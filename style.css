@@ -1,0 +1,80 @@
+/* Global Styles */
+:root {
+    --primary-pink: #fff0f5; /* Lavender Blush */
+    --primary-green: #2e7d32; /* Dark Green for text/buttons */
+    --soft-green: #e8f5e9;
+    --accent-pink: #f8bbd0;
+}
+
+body {
+    background-color: var(--primary-pink);
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Navbar Styling */
+.navbar {
+    background-color: #ffffff !important;
+    z-index: 1000;
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+    color: var(--primary-green) !important;
+}
+
+.search-bar input {
+    border-radius: 20px;
+    background-color: var(--soft-green);
+    border: none;
+}
+
+.search-bar button {
+    border-radius: 20px;
+    background-color: var(--primary-green);
+    color: white;
+}
+
+/* Hero / Banner Styling */
+.hero-card {
+    height: 220px;
+    position: relative;
+}
+
+.hero-card img {
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    background: linear-gradient(to right, rgba(0,0,0,0.7), rgba(0,0,0,0.1));
+    padding-left: 2rem;
+}
+
+.hero-card .text-warning {
+    color: #ffd54f !important;
+}
+
+/* Recipe Card Styling */
+.recipe-card {
+    background-color: white;
+    transition: transform 0.2s;
+}
+
+.recipe-card:hover {
+    transform: translateY(-3px);
+}
+
+.object-fit-cover {
+    object-fit: cover;
+}
+
+/* Button Customization */
+.btn-success {
+    background-color: var(--primary-green);
+    border-color: var(--primary-green);
+}
+
+.btn-success:hover {
+    background-color: #1b5e20;
+    border-color: #1b5e20;
+}
